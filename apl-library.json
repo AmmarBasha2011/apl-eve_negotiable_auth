@@ -1,0 +1,20 @@
+{
+  "name": "eve_negotiable_auth",
+  "package": "eve-negotiable-auth",
+  "version": "1.0.0",
+  "title": "مكتبة eve_negotiable_auth — مكتبة eve_negotiable_auth للغة APL للغة APL",
+  "description": "مكتبة eve_negotiable_auth للغة APL. كلمات عربية للغة APL تلف حزمة eve_negotiable_auth.",
+  "entry": "eve_negotiable_auth_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "eve-negotiable-auth"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "eve_negotiable_auth"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-eve_negotiable_auth"
+}
