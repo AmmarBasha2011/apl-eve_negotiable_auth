@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة eve_negotiable_auth للغة APL
 
 مكتبة eve_negotiable_auth للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `eve_negotiable_auth`.
